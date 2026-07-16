@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>حاسبة توافق الأبراج المجانية | قارن بين أي برجين فوراً - أبراج وشهور</title>
+  <meta name="description" content="احسب نسبة التوافق بين أي برجين فلكيين فوراً بناءً على العناصر والصفات الفلكية التقليدية. أداة تفاعلية مجانية لتحليل التوافق العاطفي بين الأبراج الاثني عشر.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://REPLACE-WITH-YOUR-DOMAIN.com/compatibility.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="حاسبة توافق الأبراج المجانية | قارن بين أي برجين فوراً - أبراج وشهور">
+  <meta property="og:description" content="احسب نسبة التوافق بين أي برجين فلكيين فوراً بناءً على العناصر والصفات الفلكية التقليدية. أداة تفاعلية مجانية لتحليل التوافق العاطفي بين الأبراج الاثني عشر.">
+  <meta property="og:image" content="https://d8j0ntlcm91z4.cloudfront.net/user_3FxGRxXKk4P2gweWXgc4ckqtEIZ/hf_20260703_033007_6ba0ca92-b1d9-418b-9ee4-0022f064ae60.png">
+  <meta property="og:url" content="https://REPLACE-WITH-YOUR-DOMAIN.com/compatibility.html">
+  <meta property="og:locale" content="ar_AR">
+  <meta property="og:site_name" content="فَلَك">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="حاسبة توافق الأبراج المجانية | قارن بين أي برجين فوراً - أبراج وشهور">
+  <meta name="twitter:description" content="احسب نسبة التوافق بين أي برجين فلكيين فوراً بناءً على العناصر والصفات الفلكية التقليدية. أداة تفاعلية مجانية لتحليل التوافق العاطفي بين الأبراج الاثني عشر.">
+  <meta name="twitter:image" content="https://d8j0ntlcm91z4.cloudfront.net/user_3FxGRxXKk4P2gweWXgc4ckqtEIZ/hf_20260703_033007_6ba0ca92-b1d9-418b-9ee4-0022f064ae60.png">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="theme-color" content="#f2e9d6">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@300;400;500;700;800&family=Noto+Sans+Symbols+2&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "هل نسبة التوافق دقيقة علمياً؟", "acceptedAnswer": {"@type": "Answer", "text": "النسبة تقديرية وترفيهية، مبنية على منطق فلكي تقليدي يقارن العناصر والصفات، وليست مقياساً علمياً قاطعاً للعلاقات."}}, {"@type": "Question", "name": "ما هي العناصر الأكثر توافقاً في الأبراج؟", "acceptedAnswer": {"@type": "Answer", "text": "تقليدياً، تتوافق أبراج النار مع أبراج الهواء (لأن الهواء يغذي النار)، وتتوافق أبراج التراب مع أبراج الماء (لأن الماء يروي التراب)، بينما قد يحتاج الجمع بين النار والماء أو التراب والهواء جهداً أكبر للتفاهم."}}, {"@type": "Question", "name": "هل يمكن لبرجين «غير متوافقين» أن ينجحا معاً؟", "acceptedAnswer": {"@type": "Answer", "text": "بالتأكيد. التوافق الفلكي عامل واحد بسيط من عوامل كثيرة تصنع نجاح أي علاقة، وأهمها التواصل والاحترام المتبادل والقيم المشتركة."}}]}]}</script>
+</head>
+<body>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <svg class="brand-mark" width="34" height="34" viewBox="0 0 44 44" aria-hidden="true">
+        <ellipse cx="22" cy="22" rx="19" ry="7.5" fill="none" stroke="var(--gold)" stroke-width="2.6" transform="rotate(-22 22 22)"/>
+        <circle cx="22" cy="22" r="8.5" fill="var(--ink)"/>
+        <circle cx="6.5" cy="12.5" r="2.1" fill="var(--gold)"/>
+      </svg>
+        <span class="brand-text">
+          <span class="brand-name">فَلَك</span>
+          <span class="brand-tagline">دليل الأبراج والتوافق الفلكي</span>
+        </span>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html" class="">الرئيسية</a>
+        <a href="index.html#signs" class="">الأبراج الـ12</a>
+        <a href="compatibility.html" class="active">توافق الأبراج</a>
+        <a href="index.html#finder" class="">اعرف برجك</a>
+        <a href="index.html#faq" class="">الأسئلة الشائعة</a>
+      </nav>
+      <button class="nav-toggle" aria-label="فتح القائمة">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container" style="padding-block:50px 20px">
+      <span class="hero-eyebrow">✦ أداة تفاعلية فورية</span>
+      <h1>حاسبة <span class="accent">توافق الأبراج</span></h1>
+      <p class="hero-sub">اختر أي برجين واحصل على نسبة توافق فورية مع تحليل مخصص لهذا الثنائي بالذات.</p>
+    </section>
+
+    <section class="container">
+      <div class="compat-tool reveal">
+        <div class="compat-selectors">
+          <select id="compatSign1" aria-label="البرج الأول"></select>
+          <span class="compat-vs">×</span>
+          <select id="compatSign2" aria-label="البرج الثاني"></select>
+        </div>
+        <div style="text-align:center;margin-top:22px">
+          <button id="compatBtn" class="btn btn-primary">احسب التوافق</button>
+        </div>
+        <div class="compat-result" id="compatResult"></div>
+      </div>
+    </section>
+
+    <section class="container reveal">
+      <div class="section-head">
+        <span class="kicker">كيف نحسب النتيجة</span>
+        <h2>منطق التوافق بين العناصر الأربعة</h2>
+        <p>تعتمد الحاسبة على العلاقة الفلكية التقليدية بين عناصر الأبراج الأربعة: النار، التراب، الهواء، والماء.</p>
+      </div>
+      <div class="info-grid">
+        <div class="info-chip"><span class="label">النار + الهواء</span><span class="value" style="font-size:.86rem">عالٍ ✦ الهواء يذكي شعلة النار — حماس وطاقة متبادلة</span></div>
+        <div class="info-chip"><span class="label">التراب + الماء</span><span class="value" style="font-size:.86rem">عالٍ ✦ الماء يروي التراب — استقرار عاطفي عميق</span></div>
+        <div class="info-chip"><span class="label">نفس العنصر</span><span class="value" style="font-size:.86rem">عالٍ ✦ تفاهم فوري لكن قد ينقصه التوازن أحياناً</span></div>
+        <div class="info-chip"><span class="label">النار + التراب</span><span class="value" style="font-size:.86rem">متوسط ✦ إيقاعان مختلفان يحتاجان صبراً</span></div>
+        <div class="info-chip"><span class="label">الهواء + الماء</span><span class="value" style="font-size:.86rem">متوسط ✦ فكر مقابل شعور، تكامل ممكن بوعي</span></div>
+        <div class="info-chip"><span class="label">النار + الماء</span><span class="value" style="font-size:.86rem">تحدٍ ✦ طاقتان متعاكستان تحتاجان تفاهماً واعياً</span></div>
+      </div>
+    </section>
+
+    <section class="container reveal" id="faq">
+      <div class="section-head">
+        <span class="kicker">أسئلة شائعة</span>
+        <h2>عن حاسبة التوافق</h2>
+      </div>
+      <div class="faq-list" style="max-width:760px;margin-inline:auto">
+        <div class="faq-item">
+          <button type="button" class="faq-q">هل نسبة التوافق دقيقة علمياً؟ <span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>النسبة تقديرية وترفيهية، مبنية على منطق فلكي تقليدي يقارن العناصر والصفات، وليست مقياساً علمياً قاطعاً للعلاقات.</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q">ما هي العناصر الأكثر توافقاً في الأبراج؟ <span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>تقليدياً، تتوافق أبراج النار مع أبراج الهواء (لأن الهواء يغذي النار)، وتتوافق أبراج التراب مع أبراج الماء (لأن الماء يروي التراب)، بينما قد يحتاج الجمع بين النار والماء أو التراب والهواء جهداً أكبر للتفاهم.</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q">هل يمكن لبرجين «غير متوافقين» أن ينجحا معاً؟ <span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>بالتأكيد. التوافق الفلكي عامل واحد بسيط من عوامل كثيرة تصنع نجاح أي علاقة، وأهمها التواصل والاحترام المتبادل والقيم المشتركة.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container reveal" id="all-pairs">
+      <div class="section-head">
+        <span class="kicker">دليل شامل</span>
+        <h2>توافق كل برج مع الأبراج الـ12</h2>
+        <p>78 صفحة تحليل مستقلة — اختر برجك لترى توافقه مع كل الأبراج الأخرى.</p>
+      </div>
+      <div class="compat-hub-group">
+        <h3><span aria-hidden="true">♈</span> توافق برج الحمل مع كل الأبراج</h3>
+        <div class="compat-hub-grid">
+          <a href="compat-aries-aries.html" class="compat-hub-link">♈ الحمل مع نفسه <span class="score">95%</span></a>
+          <a href="compat-aries-taurus.html" class="compat-hub-link">♉ الحمل × الثور <span class="score">48%</span></a>
+          <a href="compat-aries-gemini.html" class="compat-hub-link">♊ الحمل × الجوزاء <span class="score">84%</span></a>
+          <a href="compat-aries-cancer.html" class="compat-hub-link">♋ الحمل × السرطان <span class="score">36%</span></a>
+          <a href="compat-aries-leo.html" class="compat-hub-link">♌ الحمل × الأسد <span class="score">90%</span></a>
+          <a href="compat-aries-virgo.html" class="compat-hub-link">♍ الحمل × العذراء <span class="score">48%</span></a>
+          <a href="compat-aries-libra.html" class="compat-hub-link">♎ الحمل × الميزان <span class="score">78%</span></a>
+          <a href="compat-aries-scorpio.html" class="compat-hub-link">♏ الحمل × العقرب <span class="score">42%</span></a>
+          <a href="compat-aries-sagittarius.html" class="compat-hub-link">♐ الحمل × القوس <span class="score">90%</span></a>
+          <a href="compat-aries-capricorn.html" class="compat-hub-link">♑ الحمل × الجدي <span class="score">42%</span></a>
+          <a href="compat-aries-aquarius.html" class="compat-hub-link">♒ الحمل × الدلو <span class="score">84%</span></a>
+          <a href="compat-aries-pisces.html" class="compat-hub-link">♓ الحمل × الحوت <span class="score">42%</span></a>
+        </div>
+      </div>
+      <div class="compat-hub-group">
+        <h3><span aria-hidden="true">♉</span> توافق برج الثور مع كل الأبراج</h3>
+        <div class="compat-hub-grid">
+          <a href="compat-aries-taurus.html" class="compat-hub-link">♈ الثور × الحمل <span class="score">48%</span></a>
+          <a href="compat-taurus-taurus.html" class="compat-hub-link">♉ الثور مع نفسه <span class="score">95%</span></a>
+          <a href="compat-taurus-gemini.html" class="compat-hub-link">♊ الثور × الجوزاء <span class="score">46%</span></a>
+          <a href="compat-taurus-cancer.html" class="compat-hub-link">♋ الثور × السرطان <span class="score">82%</span></a>
+          <a href="compat-taurus-leo.html" class="compat-hub-link">♌ الثور × الأسد <span class="score">42%</span></a>
+          <a href="compat-taurus-virgo.html" class="compat-hub-link">♍ الثور × العذراء <span class="score">87%</span></a>
+          <a href="compat-taurus-libra.html" class="compat-hub-link">♎ الثور × الميزان <span class="score">46%</span></a>
+          <a href="compat-taurus-scorpio.html" class="compat-hub-link">♏ الثور × العقرب <span class="score">76%</span></a>
+          <a href="compat-taurus-sagittarius.html" class="compat-hub-link">♐ الثور × القوس <span class="score">48%</span></a>
+          <a href="compat-taurus-capricorn.html" class="compat-hub-link">♑ الثور × الجدي <span class="score">87%</span></a>
+          <a href="compat-taurus-aquarius.html" class="compat-hub-link">♒ الثور × الدلو <span class="score">40%</span></a>
+          <a href="compat-taurus-pisces.html" class="compat-hub-link">♓ الثور × الحوت <span class="score">82%</span></a>
+        </div>
+      </div>
+      <div class="compat-hub-group">
+        <h3><span aria-hidden="true">♊</span> توافق برج الجوزاء مع كل الأبراج</h3>
+        <div class="compat-hub-grid">
+          <a href="compat-aries-gemini.html" class="compat-hub-link">♈ الجوزاء × الحمل <span class="score">84%</span></a>
+          <a href="compat-taurus-gemini.html" class="compat-hub-link">♉ الجوزاء × الثور <span class="score">46%</span></a>
+          <a href="compat-gemini-gemini.html" class="compat-hub-link">♊ الجوزاء مع نفسه <span class="score">95%</span></a>
+          <a href="compat-gemini-cancer.html" class="compat-hub-link">♋ الجوزاء × السرطان <span class="score">52%</span></a>
+          <a href="compat-gemini-leo.html" class="compat-hub-link">♌ الجوزاء × الأسد <span class="score">84%</span></a>
+          <a href="compat-gemini-virgo.html" class="compat-hub-link">♍ الجوزاء × العذراء <span class="score">40%</span></a>
+          <a href="compat-gemini-libra.html" class="compat-hub-link">♎ الجوزاء × الميزان <span class="score">86%</span></a>
+          <a href="compat-gemini-scorpio.html" class="compat-hub-link">♏ الجوزاء × العقرب <span class="score">52%</span></a>
+          <a href="compat-gemini-sagittarius.html" class="compat-hub-link">♐ الجوزاء × القوس <span class="score">78%</span></a>
+          <a href="compat-gemini-capricorn.html" class="compat-hub-link">♑ الجوزاء × الجدي <span class="score">46%</span></a>
+          <a href="compat-gemini-aquarius.html" class="compat-hub-link">♒ الجوزاء × الدلو <span class="score">86%</span></a>
+          <a href="compat-gemini-pisces.html" class="compat-hub-link">♓ الجوزاء × الحوت <span class="score">46%</span></a>
+        </div>
+      </div>
+      <div class="compat-hub-group">
+        <h3><span aria-hidden="true">♋</span> توافق برج السرطان مع كل الأبراج</h3>
+        <div class="compat-hub-grid">
+          <a href="compat-aries-cancer.html" class="compat-hub-link">♈ السرطان × الحمل <span class="score">36%</span></a>
+          <a href="compat-taurus-cancer.html" class="compat-hub-link">♉ السرطان × الثور <span class="score">82%</span></a>
+          <a href="compat-gemini-cancer.html" class="compat-hub-link">♊ السرطان × الجوزاء <span class="score">52%</span></a>
+          <a href="compat-cancer-cancer.html" class="compat-hub-link">♋ السرطان مع نفسه <span class="score">95%</span></a>
+          <a href="compat-cancer-leo.html" class="compat-hub-link">♌ السرطان × الأسد <span class="score">42%</span></a>
+          <a href="compat-cancer-virgo.html" class="compat-hub-link">♍ السرطان × العذراء <span class="score">82%</span></a>
+          <a href="compat-cancer-libra.html" class="compat-hub-link">♎ السرطان × الميزان <span class="score">46%</span></a>
+          <a href="compat-cancer-scorpio.html" class="compat-hub-link">♏ السرطان × العقرب <span class="score">88%</span></a>
+          <a href="compat-cancer-sagittarius.html" class="compat-hub-link">♐ السرطان × القوس <span class="score">42%</span></a>
+          <a href="compat-cancer-capricorn.html" class="compat-hub-link">♑ السرطان × الجدي <span class="score">76%</span></a>
+          <a href="compat-cancer-aquarius.html" class="compat-hub-link">♒ السرطان × الدلو <span class="score">52%</span></a>
+          <a href="compat-cancer-pisces.html" class="compat-hub-link">♓ السرطان × الحوت <span class="score">88%</span></a>
+        </div>
+      </div>
+      <div class="compat-hub-group">
+        <h3><span aria-hidden="true">♌</span> توافق برج الأسد مع كل الأبراج</h3>
+        <div class="compat-hub-grid">
+          <a href="compat-aries-leo.html" class="compat-hub-link">♈ الأسد × الحمل <span class="score">90%</span></a>
+          <a href="compat-taurus-leo.html" class="compat-hub-link">♉ الأسد × الثور <span class="score">42%</span></a>
+          <a href="compat-gemini-leo.html" class="compat-hub-link">♊ الأسد × الجوزاء <span class="score">84%</span></a>
+          <a href="compat-cancer-leo.html" class="compat-hub-link">♋ الأسد × السرطان <span class="score">42%</span></a>
+          <a href="compat-leo-leo.html" class="compat-hub-link">♌ الأسد مع نفسه <span class="score">95%</span></a>
+          <a href="compat-leo-virgo.html" class="compat-hub-link">♍ الأسد × العذراء <span class="score">48%</span></a>
+          <a href="compat-leo-libra.html" class="compat-hub-link">♎ الأسد × الميزان <span class="score">84%</span></a>
+          <a href="compat-leo-scorpio.html" class="compat-hub-link">♏ الأسد × العقرب <span class="score">36%</span></a>
+          <a href="compat-leo-sagittarius.html" class="compat-hub-link">♐ الأسد × القوس <span class="score">90%</span></a>
+          <a href="compat-leo-capricorn.html" class="compat-hub-link">♑ الأسد × الجدي <span class="score">48%</span></a>
+          <a href="compat-leo-aquarius.html" class="compat-hub-link">♒ الأسد × الدلو <span class="score">78%</span></a>
+          <a href="compat-leo-pisces.html" class="compat-hub-link">♓ الأسد × الحوت <span class="score">42%</span></a>
+        </div>
+      </div>
+      <div class="compat-hub-group">
+        <h3><span aria-hidden="true">♍</span> توافق برج العذراء مع كل الأبراج</h3>
+        <div class="compat-hub-grid">
+          <a href="compat-aries-virgo.html" class="compat-hub-link">♈ العذراء × الحمل <span class="score">48%</span></a>
+          <a href="compat-taurus-virgo.html" class="compat-hub-link">♉ العذراء × الثور <span class="score">87%</span></a>
+          <a href="compat-gemini-virgo.html" class="compat-hub-link">♊ العذراء × الجوزاء <span class="score">40%</span></a>
+          <a href="compat-cancer-virgo.html" class="compat-hub-link">♋ العذراء × السرطان <span class="score">82%</span></a>
+          <a href="compat-leo-virgo.html" class="compat-hub-link">♌ العذراء × الأسد <span class="score">48%</span></a>
+          <a href="compat-virgo-virgo.html" class="compat-hub-link">♍ العذراء مع نفسه <span class="score">95%</span></a>
+          <a href="compat-virgo-libra.html" class="compat-hub-link">♎ العذراء × الميزان <span class="score">46%</span></a>
+          <a href="compat-virgo-scorpio.html" class="compat-hub-link">♏ العذراء × العقرب <span class="score">82%</span></a>
+          <a href="compat-virgo-sagittarius.html" class="compat-hub-link">♐ العذراء × القوس <span class="score">42%</span></a>
+          <a href="compat-virgo-capricorn.html" class="compat-hub-link">♑ العذراء × الجدي <span class="score">87%</span></a>
+          <a href="compat-virgo-aquarius.html" class="compat-hub-link">♒ العذراء × الدلو <span class="score">46%</span></a>
+          <a href="compat-virgo-pisces.html" class="compat-hub-link">♓ العذراء × الحوت <span class="score">76%</span></a>
+        </div>
+      </div>
+      <div class="compat-hub-group">
+        <h3><span aria-hidden="true">♎</span> توافق برج الميزان مع كل الأبراج</h3>
+        <div class="compat-hub-grid">
+          <a href="compat-aries-libra.html" class="compat-hub-link">♈ الميزان × الحمل <span class="score">78%</span></a>
+          <a href="compat-taurus-libra.html" class="compat-hub-link">♉ الميزان × الثور <span class="score">46%</span></a>
+          <a href="compat-gemini-libra.html" class="compat-hub-link">♊ الميزان × الجوزاء <span class="score">86%</span></a>
+          <a href="compat-cancer-libra.html" class="compat-hub-link">♋ الميزان × السرطان <span class="score">46%</span></a>
+          <a href="compat-leo-libra.html" class="compat-hub-link">♌ الميزان × الأسد <span class="score">84%</span></a>
+          <a href="compat-virgo-libra.html" class="compat-hub-link">♍ الميزان × العذراء <span class="score">46%</span></a>
+          <a href="compat-libra-libra.html" class="compat-hub-link">♎ الميزان مع نفسه <span class="score">95%</span></a>
+          <a href="compat-libra-scorpio.html" class="compat-hub-link">♏ الميزان × العقرب <span class="score">52%</span></a>
+          <a href="compat-libra-sagittarius.html" class="compat-hub-link">♐ الميزان × القوس <span class="score">84%</span></a>
+          <a href="compat-libra-capricorn.html" class="compat-hub-link">♑ الميزان × الجدي <span class="score">40%</span></a>
+          <a href="compat-libra-aquarius.html" class="compat-hub-link">♒ الميزان × الدلو <span class="score">86%</span></a>
+          <a href="compat-libra-pisces.html" class="compat-hub-link">♓ الميزان × الحوت <span class="score">52%</span></a>
+        </div>
+      </div>
+      <div class="compat-hub-group">
+        <h3><span aria-hidden="true">♏</span> توافق برج العقرب مع كل الأبراج</h3>
+        <div class="compat-hub-grid">
+          <a href="compat-aries-scorpio.html" class="compat-hub-link">♈ العقرب × الحمل <span class="score">42%</span></a>
+          <a href="compat-taurus-scorpio.html" class="compat-hub-link">♉ العقرب × الثور <span class="score">76%</span></a>
+          <a href="compat-gemini-scorpio.html" class="compat-hub-link">♊ العقرب × الجوزاء <span class="score">52%</span></a>
+          <a href="compat-cancer-scorpio.html" class="compat-hub-link">♋ العقرب × السرطان <span class="score">88%</span></a>
+          <a href="compat-leo-scorpio.html" class="compat-hub-link">♌ العقرب × الأسد <span class="score">36%</span></a>
+          <a href="compat-virgo-scorpio.html" class="compat-hub-link">♍ العقرب × العذراء <span class="score">82%</span></a>
+          <a href="compat-libra-scorpio.html" class="compat-hub-link">♎ العقرب × الميزان <span class="score">52%</span></a>
+          <a href="compat-scorpio-scorpio.html" class="compat-hub-link">♏ العقرب مع نفسه <span class="score">95%</span></a>
+          <a href="compat-scorpio-sagittarius.html" class="compat-hub-link">♐ العقرب × القوس <span class="score">42%</span></a>
+          <a href="compat-scorpio-capricorn.html" class="compat-hub-link">♑ العقرب × الجدي <span class="score">82%</span></a>
+          <a href="compat-scorpio-aquarius.html" class="compat-hub-link">♒ العقرب × الدلو <span class="score">46%</span></a>
+          <a href="compat-scorpio-pisces.html" class="compat-hub-link">♓ العقرب × الحوت <span class="score">88%</span></a>
+        </div>
+      </div>
+      <div class="compat-hub-group">
+        <h3><span aria-hidden="true">♐</span> توافق برج القوس مع كل الأبراج</h3>
+        <div class="compat-hub-grid">
+          <a href="compat-aries-sagittarius.html" class="compat-hub-link">♈ القوس × الحمل <span class="score">90%</span></a>
+          <a href="compat-taurus-sagittarius.html" class="compat-hub-link">♉ القوس × الثور <span class="score">48%</span></a>
+          <a href="compat-gemini-sagittarius.html" class="compat-hub-link">♊ القوس × الجوزاء <span class="score">78%</span></a>
+          <a href="compat-cancer-sagittarius.html" class="compat-hub-link">♋ القوس × السرطان <span class="score">42%</span></a>
+          <a href="compat-leo-sagittarius.html" class="compat-hub-link">♌ القوس × الأسد <span class="score">90%</span></a>
+          <a href="compat-virgo-sagittarius.html" class="compat-hub-link">♍ القوس × العذراء <span class="score">42%</span></a>
+          <a href="compat-libra-sagittarius.html" class="compat-hub-link">♎ القوس × الميزان <span class="score">84%</span></a>
+          <a href="compat-scorpio-sagittarius.html" class="compat-hub-link">♏ القوس × العقرب <span class="score">42%</span></a>
+          <a href="compat-sagittarius-sagittarius.html" class="compat-hub-link">♐ القوس مع نفسه <span class="score">95%</span></a>
+          <a href="compat-sagittarius-capricorn.html" class="compat-hub-link">♑ القوس × الجدي <span class="score">48%</span></a>
+          <a href="compat-sagittarius-aquarius.html" class="compat-hub-link">♒ القوس × الدلو <span class="score">84%</span></a>
+          <a href="compat-sagittarius-pisces.html" class="compat-hub-link">♓ القوس × الحوت <span class="score">36%</span></a>
+        </div>
+      </div>
+      <div class="compat-hub-group">
+        <h3><span aria-hidden="true">♑</span> توافق برج الجدي مع كل الأبراج</h3>
+        <div class="compat-hub-grid">
+          <a href="compat-aries-capricorn.html" class="compat-hub-link">♈ الجدي × الحمل <span class="score">42%</span></a>
+          <a href="compat-taurus-capricorn.html" class="compat-hub-link">♉ الجدي × الثور <span class="score">87%</span></a>
+          <a href="compat-gemini-capricorn.html" class="compat-hub-link">♊ الجدي × الجوزاء <span class="score">46%</span></a>
+          <a href="compat-cancer-capricorn.html" class="compat-hub-link">♋ الجدي × السرطان <span class="score">76%</span></a>
+          <a href="compat-leo-capricorn.html" class="compat-hub-link">♌ الجدي × الأسد <span class="score">48%</span></a>
+          <a href="compat-virgo-capricorn.html" class="compat-hub-link">♍ الجدي × العذراء <span class="score">87%</span></a>
+          <a href="compat-libra-capricorn.html" class="compat-hub-link">♎ الجدي × الميزان <span class="score">40%</span></a>
+          <a href="compat-scorpio-capricorn.html" class="compat-hub-link">♏ الجدي × العقرب <span class="score">82%</span></a>
+          <a href="compat-sagittarius-capricorn.html" class="compat-hub-link">♐ الجدي × القوس <span class="score">48%</span></a>
+          <a href="compat-capricorn-capricorn.html" class="compat-hub-link">♑ الجدي مع نفسه <span class="score">95%</span></a>
+          <a href="compat-capricorn-aquarius.html" class="compat-hub-link">♒ الجدي × الدلو <span class="score">46%</span></a>
+          <a href="compat-capricorn-pisces.html" class="compat-hub-link">♓ الجدي × الحوت <span class="score">82%</span></a>
+        </div>
+      </div>
+      <div class="compat-hub-group">
+        <h3><span aria-hidden="true">♒</span> توافق برج الدلو مع كل الأبراج</h3>
+        <div class="compat-hub-grid">
+          <a href="compat-aries-aquarius.html" class="compat-hub-link">♈ الدلو × الحمل <span class="score">84%</span></a>
+          <a href="compat-taurus-aquarius.html" class="compat-hub-link">♉ الدلو × الثور <span class="score">40%</span></a>
+          <a href="compat-gemini-aquarius.html" class="compat-hub-link">♊ الدلو × الجوزاء <span class="score">86%</span></a>
+          <a href="compat-cancer-aquarius.html" class="compat-hub-link">♋ الدلو × السرطان <span class="score">52%</span></a>
+          <a href="compat-leo-aquarius.html" class="compat-hub-link">♌ الدلو × الأسد <span class="score">78%</span></a>
+          <a href="compat-virgo-aquarius.html" class="compat-hub-link">♍ الدلو × العذراء <span class="score">46%</span></a>
+          <a href="compat-libra-aquarius.html" class="compat-hub-link">♎ الدلو × الميزان <span class="score">86%</span></a>
+          <a href="compat-scorpio-aquarius.html" class="compat-hub-link">♏ الدلو × العقرب <span class="score">46%</span></a>
+          <a href="compat-sagittarius-aquarius.html" class="compat-hub-link">♐ الدلو × القوس <span class="score">84%</span></a>
+          <a href="compat-capricorn-aquarius.html" class="compat-hub-link">♑ الدلو × الجدي <span class="score">46%</span></a>
+          <a href="compat-aquarius-aquarius.html" class="compat-hub-link">♒ الدلو مع نفسه <span class="score">95%</span></a>
+          <a href="compat-aquarius-pisces.html" class="compat-hub-link">♓ الدلو × الحوت <span class="score">52%</span></a>
+        </div>
+      </div>
+      <div class="compat-hub-group">
+        <h3><span aria-hidden="true">♓</span> توافق برج الحوت مع كل الأبراج</h3>
+        <div class="compat-hub-grid">
+          <a href="compat-aries-pisces.html" class="compat-hub-link">♈ الحوت × الحمل <span class="score">42%</span></a>
+          <a href="compat-taurus-pisces.html" class="compat-hub-link">♉ الحوت × الثور <span class="score">82%</span></a>
+          <a href="compat-gemini-pisces.html" class="compat-hub-link">♊ الحوت × الجوزاء <span class="score">46%</span></a>
+          <a href="compat-cancer-pisces.html" class="compat-hub-link">♋ الحوت × السرطان <span class="score">88%</span></a>
+          <a href="compat-leo-pisces.html" class="compat-hub-link">♌ الحوت × الأسد <span class="score">42%</span></a>
+          <a href="compat-virgo-pisces.html" class="compat-hub-link">♍ الحوت × العذراء <span class="score">76%</span></a>
+          <a href="compat-libra-pisces.html" class="compat-hub-link">♎ الحوت × الميزان <span class="score">52%</span></a>
+          <a href="compat-scorpio-pisces.html" class="compat-hub-link">♏ الحوت × العقرب <span class="score">88%</span></a>
+          <a href="compat-sagittarius-pisces.html" class="compat-hub-link">♐ الحوت × القوس <span class="score">36%</span></a>
+          <a href="compat-capricorn-pisces.html" class="compat-hub-link">♑ الحوت × الجدي <span class="score">82%</span></a>
+          <a href="compat-aquarius-pisces.html" class="compat-hub-link">♒ الحوت × الدلو <span class="score">52%</span></a>
+          <a href="compat-pisces-pisces.html" class="compat-hub-link">♓ الحوت مع نفسه <span class="score">95%</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-links">
+        <a href="index.html">الرئيسية</a>
+        <a href="compatibility.html">توافق الأبراج</a>
+        <a href="index.html#signs">كل الأبراج</a>
+        <a href="index.html#faq">الأسئلة الشائعة</a>
+      </div>
+      <p><span aria-hidden="true">✦</span> فَلَك — دليلك اليومي لعالم الأبراج والتوافق الفلكي</p>
+      <p class="disclaimer">المحتوى في هذا الموقع مخصص للترفيه والتأمل الذاتي فقط، ولا يُغني عن القرار الشخصي أو الاستشارة المتخصصة في أي مجال طبي أو مالي أو نفسي.</p>
+    </div>
+  </footer>
+  <script src="assets/data.js"></script>
+  <script src="assets/main.js"></script>
+</body>
+</html>
