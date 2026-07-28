@@ -1,0 +1,6 @@
+# ضع هنا سطر AdSense الرسمي بعد قبول حسابك في Google AdSense
+# شكل السطر يكون كالتالي (استبدل XXXXXXXXXXXXXXXX برقم الناشر ديالك):
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+#
+# تقدر تلقى الرقم ديالك (pub-...) فحساب AdSense ديالك تحت:
+# Account > Account information > Publisher ID
