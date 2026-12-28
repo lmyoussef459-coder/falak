@@ -1,3 +1,9 @@
+// ===== Google Analytics (Xenivora) =====
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+(function(){var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id=GTM-MWVXTNFX';document.head.appendChild(s);})();
+
 // ===== أبراج وشهور — التفاعلات المشتركة =====
 document.addEventListener("DOMContentLoaded", () => {
   initStarfield();
