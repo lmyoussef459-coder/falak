@@ -62,3 +62,8 @@ python3 set-domain.py https://your-real-domain.com
 ## 🔧 تخصيص المحتوى لاحقاً
 
 كل نصوص الأبراج موجودة في ملف `build_data.py` (إن طلبت مني الملفات المصدرية الكاملة) — يمكنك أو يمكنني تعديل أي نص، إضافة "برج اليوم" متجدد، أو توسيع أي قسم بسهولة لأن الموقع مبني بهيكلية بسيطة وواضحة.
+
+
+## Deployment
+
+xenivora.online is deployed on Cloudflare Workers (static assets) from this repository's `main` branch. Pushes to `main` deploy automatically.
