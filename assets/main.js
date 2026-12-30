@@ -268,3 +268,27 @@ function initFaq() {
     });
   });
 }
+
+// ===== Language switcher (AR / EN / FR) =====
+(function(){
+  var translated = {"index.html":1,"tools.html":1,"rising-sign.html":1,"moon-sign.html":1,"compatibility.html":1,"daily.html":1,"weekly.html":1,"what-is-rising-sign.html":1,"know-your-sign-birth-date.html":1,"what-is-moon-sign.html":1,"how-compatibility-works.html":1,"aries.html":1,"taurus.html":1,"gemini.html":1,"cancer.html":1,"leo.html":1,"virgo.html":1,"libra.html":1,"scorpio.html":1,"sagittarius.html":1,"capricorn.html":1,"aquarius.html":1,"pisces.html":1};
+  function addSwitcher(){
+    if(document.querySelector('.xenivora-lang-switcher')) return;
+    var path = location.pathname;
+    var inLang = /\/(en|fr)\//.test(path);
+    var file = path.split('/').pop() || 'index.html';
+    if(!/\.html$/.test(file)) file = 'index.html';
+    var base = inLang ? '../' : '';
+    var target = translated[file] ? file : 'index.html';
+    var arHref = base + target;
+    var enHref = inLang ? '../en/' + target : 'en/' + target;
+    var frHref = inLang ? '../fr/' + target : 'fr/' + target;
+    var nav = document.createElement('nav');
+    nav.className = 'xenivora-lang-switcher';
+    nav.setAttribute('aria-label','Language');
+    nav.style.cssText = 'position:fixed;top:10px;inset-inline-end:10px;z-index:9999;background:#17263f;color:#fff;border-radius:999px;padding:6px 12px;font:600 14px system-ui,sans-serif;box-shadow:0 2px 10px rgba(0,0,0,.25)';
+    nav.innerHTML = '<a style="color:#f2c96b;text-decoration:none;margin:0 4px" href="'+arHref+'">العربية</a>·<a style="color:#f2c96b;text-decoration:none;margin:0 4px" href="'+enHref+'">EN</a>·<a style="color:#f2c96b;text-decoration:none;margin:0 4px" href="'+frHref+'">FR</a>';
+    document.body.appendChild(nav);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',addSwitcher); else addSwitcher();
+})();

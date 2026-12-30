@@ -768,4 +768,50 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url><loc>https://xenivora.online/en/index.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/en/tools.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/en/rising-sign.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/en/moon-sign.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/en/compatibility.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/en/daily.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/en/weekly.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/en/what-is-rising-sign.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/en/know-your-sign-birth-date.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/en/what-is-moon-sign.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/en/how-compatibility-works.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/en/aries.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/en/taurus.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/en/gemini.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/en/cancer.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/en/leo.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/en/virgo.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/en/libra.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/en/scorpio.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/en/sagittarius.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/en/capricorn.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/en/aquarius.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/en/pisces.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/fr/index.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/fr/tools.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/fr/rising-sign.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/fr/moon-sign.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/fr/compatibility.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/fr/daily.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/fr/weekly.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/fr/what-is-rising-sign.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/fr/know-your-sign-birth-date.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/fr/what-is-moon-sign.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/fr/how-compatibility-works.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/fr/aries.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/fr/taurus.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/fr/gemini.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/fr/cancer.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/fr/leo.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/fr/virgo.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/fr/libra.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/fr/scorpio.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/fr/sagittarius.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/fr/capricorn.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/fr/aquarius.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://xenivora.online/fr/pisces.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
 </urlset>
