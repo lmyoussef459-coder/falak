@@ -1,0 +1,39 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حاسبة البرج الطالع مجاناً - Xenivora</title><meta name="description" content="احسب برجك الطالع من تاريخ وساعة ومكان الولادة مجاناً بالعربية، مع شرح معنى كل طالع."><meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://xenivora.online/rising-sign.html"><meta property="og:type" content="website"><meta property="og:title" content="حاسبة البرج الطالع مجاناً">
+<meta property="og:description" content="احسب برجك الطالع من تاريخ وساعة ومكان الولادة مجاناً بالعربية، مع شرح معنى كل طالع."><meta property="og:image" content="https://xenivora.online/assets/sign-leo.svg">
+<meta property="og:url" content="https://xenivora.online/rising-sign.html"><meta property="og:locale" content="ar_AR"><meta property="og:site_name" content="Xenivora">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><meta name="theme-color" content="#f2e9d6">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css"><style>.tool-card{background:var(--bg-surface);border:1.5px solid var(--ink);border-radius:22px;padding:28px;box-shadow:var(--shadow-stamp);max-width:760px;margin:0 auto 40px}.tool-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin:30px 0}.tool-grid a{background:var(--bg-surface);border:1.5px solid var(--ink);border-radius:18px;padding:24px;display:block}.tool-grid a:hover{background:var(--bg-surface-hover)}label{display:block;margin:14px 0 6px;color:var(--text-secondary)}input,select{width:100%;padding:12px;border:1.5px solid var(--ink);border-radius:10px;background:#fff8ec;font-family:inherit;font-size:1rem}.result{margin-top:22px;padding:20px;border-radius:14px;background:var(--bg-deep);display:none}.result.show{display:block}.big-sign{font-family:var(--font-display);font-size:2.2rem;color:var(--gold-dim)}.note{font-size:.92rem;color:var(--text-muted)}</style></head><body>
+<canvas id="starfield" aria-hidden="true"></canvas><header class="site-header"><div class="container header-inner"><a href="index.html" class="brand"><span class="brand-text"><span class="brand-name">Xenivora</span><span class="brand-tagline">دليل الأبراج والتوافق الفلكي</span></span></a>
+<nav class="main-nav"><a href="index.html">الرئيسية</a><a href="daily.html">حظ اليوم</a><a href="weekly.html">حظ الأسبوع</a><a href="compatibility.html">توافق الأبراج</a><a href="tools.html" class="active">الأدوات المجانية</a></nav><button class="nav-toggle" aria-label="فتح القائمة">☰</button></div></header><main>
+<section class="hero container" style="padding-block:50px 20px"><span class="hero-eyebrow">✦ أداة مجانية</span>
+<h1>حاسبة <span class="accent">البرج الطالع</span></h1><p class="hero-sub">الطالع هو البرج الذي كان يصعد في الأفق الشرقي لحظة ولادتك. أدخل تاريخ وساعة الولادة ومدينتك لاكتشافه.</p></section>
+<section class="container"><div class="tool-card">
+<label for="rDate">تاريخ الولادة</label><input type="date" id="rDate">
+<label for="rTime">ساعة الولادة (تقريباً إن لم تعرفها بالضبط)</label><input type="time" id="rTime" value="12:00">
+<label for="rCity">مدينة الولادة</label><select id="rCity">
+<option value="-7.6,1">الدار البيضاء / المغرب (UTC+1)</option><option value="-6.8,1">الرباط / المغرب</option><option value="-5.0,1">طنجة / المغرب</option>
+<option value="3.4,1">الجزائر (UTC+1)</option><option value="10.2,1">تونس (UTC+1)</option><option value="31.2,2">القاهرة (UTC+2)</option>
+<option value="46.7,3">الرياض (UTC+3)</option><option value="55.3,4">دبي (UTC+4)</option><option value="35.5,2">بيروت / عمّان (UTC+2)</option>
+<option value="44.4,3">بغداد (UTC+3)</option><option value="2.35,1">باريس (UTC+1)</option><option value="0,0">لندن (UTC)</option>
+<option value="-74,-5">نيويورك (UTC-5)</option><option value="-118,-8">لوس أنجلوس (UTC-8)</option></select>
+<div style="text-align:center;margin-top:22px"><button id="rBtn" class="btn btn-primary">احسب برجي الطالع</button></div>
+<div class="result" id="rResult"></div>
+<p class="note">حساب تقريبي: نستخدم خط طول المدينة وفارق التوقيت القياسي، دون احتساب التوقيت الصيفي التاريخي أو الإحداثيات الدقيقة. إذا وُلدت قرب حدود برجين فقد يختلف الطالع الدقيق. النتيجة للتسلية والتأمل.</p>
+</div>
+<h2>لماذا يهمّ الطالع؟</h2><p>في التقاليد الفلكية، الطالع هو أول ما يلاحظه الناس فيك: مظهرك، طاقتك، وطريقتك في بدء الأمور. كثيرون يشعرون أن وصف طالعهم يشبههم أكثر من برجهم الشمسي، خصوصاً في الانطباعات الأولى. ولأن الطالع يتبدل كل ساعتين تقريباً، فإن ساعة الولادة الدقيقة من شهادة الميلاد تعطي نتيجة أوثق.</p>
+<p>جرّب أيضاً <a href="moon-sign.html">حاسبة برج القمر</a> و<a href="compatibility.html">حاسبة توافق الأبراج</a>، أو اقرأ <a href="daily.html">حظك اليوم</a>.</p>
+</section><script>const SIGNS=[['الحمل','♈','aries','ناري','جريء ومباشر، يفتح الأبواب بطاقته وحماسه'],['الثور','♉','taurus','ترابي','هادئ وصبور، يحب الاستقرار والجمال الملموس'],['الجوزاء','♊','gemini','هوائي','فضولي وسريع البديهة، يعشق الكلام والأفكار'],['السرطان','♋','cancer','مائي','حساس وحنون، يحمي من يحب ويقدّر البيت'],['الأسد','♌','leo','ناري','واثق وكريم، يحب أن يُرى ويُقدَّر'],['العذراء','♍','virgo','ترابي','دقيق وعملي، يلاحظ التفاصيل التي تفوت غيره'],['الميزان','♎','libra','هوائي','دبلوماسي وذو ذوق، يبحث عن التوازن والانسجام'],['العقرب','♏','scorpio','مائي','عميق وغامض، مشاعره قوية وولاؤه نادر'],['القوس','♐','sagittarius','ناري','مغامر وصريح، يعشق الحرية والسفر والمعنى'],['الجدي','♑','capricorn','ترابي','طموح ومنضبط، يبني نجاحه خطوة خطوة'],['الدلو','♒','aquarius','هوائي','مستقل ومبتكر، يفكر خارج الصندوق دائماً'],['الحوت','♓','pisces','مائي','حالم ومتعاطف، خياله واسع وقلبه كبير']];
+function showSign(el,i,extra){const s=SIGNS[i];el.innerHTML='<div class="big-sign">'+s[1]+' برج '+s[0]+'</div><p>عنصر '+s[3]+' — '+s[4]+'.</p>'+(extra||'')+'<p><a class="btn btn-primary" href="'+s[2]+'.html">اقرأ صفحة برج '+s[0]+' الكاملة</a> <a class="btn btn-ghost" href="daily-'+s[2]+'.html">حظ '+s[0]+' اليوم</a></p>';el.classList.add('show');}
+document.getElementById('rBtn').onclick=function(){var d=document.getElementById('rDate').value,t=document.getElementById('rTime').value||'12:00';var el=document.getElementById('rResult');if(!d){el.innerHTML='<p>اختر تاريخ الولادة أولاً.</p>';el.classList.add('show');return;}
+var c=document.getElementById('rCity').value.split(',').map(Number);var lon=c[0],tz=c[1];
+var p=d.split('-').map(Number),tm=t.split(':').map(Number);
+var utc=Date.UTC(p[0],p[1]-1,p[2],tm[0]-tz,tm[1]);
+var JD=utc/86400000+2440587.5;var T=(JD-2451545)/36525;
+var gmst=280.46061837+360.98564736629*(JD-2451545)+0.000387933*T*T;gmst=((gmst%360)+360)%360;
+var lst=((gmst+lon)%360+360)%360;var ramc=lst*Math.PI/180;var eps=23.4393*Math.PI/180;var lat=33*Math.PI/180;
+var asc=Math.atan2(Math.cos(ramc),-(Math.sin(ramc)*Math.cos(eps)+Math.tan(lat)*Math.sin(eps)))*180/Math.PI;asc=((asc%360)+360)%360;
+var i=Math.floor(asc/30)%12;showSign(el,i,'<p>هذا هو طالعك التقريبي: الوجه الذي تقدّمه للعالم وانطباعك الأول لدى الآخرين.</p>');};
+</script></main><footer class="site-footer"><div class="container"><p>Xenivora — محتوى الأبراج للتسلية والتأمل الذاتي، وليس نصيحة طبية أو مالية أو قانونية.</p><p><a href="tools.html">الأدوات المجانية</a> · <a href="compatibility.html">توافق الأبراج</a> · <a href="daily.html">حظ اليوم</a> · <a href="about.html">من نحن</a></p></div></footer><script src="assets/main.js"></script></body></html>
